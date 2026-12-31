@@ -1,0 +1,157 @@
+{
+  "unknownFolder": "_unknown_date",
+  "defaultDateTags": [
+    "DateTimeOriginal",
+    "CreateDate",
+    "DateCreated"
+  ],
+  "videoDateTags": [
+    "CreationDate",
+    "DateTimeOriginal",
+    "MediaCreateDate",
+    "CreateDate",
+    "TrackCreateDate"
+  ],
+  "defaultExtensions": [
+    "jpg",
+    "jpeg",
+    "png",
+    "heic",
+    "heif",
+    "hif",
+    "webp",
+    "tif",
+    "tiff",
+    "cr2",
+    "cr3",
+    "arw",
+    "nef",
+    "nrw",
+    "raf",
+    "dng",
+    "orf",
+    "rw2"
+  ],
+  "videoExtensions": [
+    "mp4",
+    "mov",
+    "m4v",
+    "3gp",
+    "avi",
+    "mkv",
+    "mts",
+    "m2ts",
+    "wmv"
+  ],
+  "cameras": {
+    "canon": {
+      "makePatterns": [
+        "Canon"
+      ],
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "cr2",
+        "cr3",
+        "hif",
+        "heif"
+      ],
+      "dateTags": [
+        "DateTimeOriginal",
+        "CreateDate"
+      ],
+      "notes": "Baseline Canon profile matching: exiftool \"-FileName<DateTimeOriginal\" -d \"%Y%m%d_%H%M%S_%%f.%%e\" *.jpg"
+    },
+    "sony": {
+      "makePatterns": [
+        "SONY"
+      ],
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "arw",
+        "hif"
+      ],
+      "dateTags": [
+        "DateTimeOriginal",
+        "CreateDate"
+      ],
+      "notes": "Sony Alpha / Cyber-shot still photos (JPEG, ARW, HIF)."
+    },
+    "nikon": {
+      "makePatterns": [
+        "NIKON"
+      ],
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "nef",
+        "nrw"
+      ],
+      "dateTags": [
+        "DateTimeOriginal",
+        "CreateDate"
+      ],
+      "notes": "Nikon DSLR / Z-series still photos (JPEG, NEF, NRW)."
+    },
+    "fujifilm": {
+      "makePatterns": [
+        "FUJIFILM"
+      ],
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "raf"
+      ],
+      "dateTags": [
+        "DateTimeOriginal",
+        "CreateDate"
+      ],
+      "notes": "Fujifilm X / GFX still photos (JPEG, RAF)."
+    },
+    "apple": {
+      "makePatterns": [
+        "Apple"
+      ],
+      "extensions": [
+        "heic",
+        "heif",
+        "jpg",
+        "jpeg",
+        "dng",
+        "png"
+      ],
+      "dateTags": [
+        "DateTimeOriginal",
+        "CreateDate",
+        "CreationDate"
+      ],
+      "notes": "iPhone / iPad photos (HEIC, JPG, ProRAW DNG)."
+    },
+    "android": {
+      "makePatterns": [
+        "samsung",
+        "Google",
+        "Xiaomi",
+        "OPPO",
+        "vivo",
+        "OnePlus",
+        "HUAWEI",
+        "realme",
+        "asus"
+      ],
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "heic",
+        "dng",
+        "webp"
+      ],
+      "dateTags": [
+        "DateTimeOriginal",
+        "CreateDate"
+      ],
+      "notes": "Common Android smartphones."
+    }
+  }
+}
